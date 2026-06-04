@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "X5q0L9GzYVk=",
+  "success": true,
+  "projectFilePath": "/home/fedor/Projects/stis/OntologyLibrary/OntologyLibrary.csproj",
+  "expectedPackageFiles": [
+    "/home/fedor/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.8/microsoft.aspnetcore.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

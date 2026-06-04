@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "DGdJX50y3a0=",
+  "success": true,
+  "projectFilePath": "/home/fedor/Projects/stis/ConceptApp/ConceptApp.csproj",
+  "expectedPackageFiles": [
+    "/home/fedor/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.8/microsoft.aspnetcore.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

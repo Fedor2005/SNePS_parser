@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConceptApp/ConceptApp.csproj" />
+  <Project Path="OntologyLibrary/OntologyLibrary.csproj" />
+  <Project Path="SnepsParser/SnepsParser.csproj" />
+</Solution>
